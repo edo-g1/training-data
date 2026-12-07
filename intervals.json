@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:13:13.814855",
+  "generated_at": "2026-12-07T22:51:07.404233",
   "version": "3.112",
   "script_hash": "d151d2e118f2",
   "scan_hours": 72,
@@ -1128,6 +1128,82 @@
           "zone": 2,
           "training_load": 10.080532,
           "decoupling": -21.097368
+        }
+      ]
+    },
+    {
+      "activity_id": "i219441390",
+      "date": "2026-12-07",
+      "type": "Run",
+      "name": "Corsa dell'ora di pranzo",
+      "interval_summary": [
+        "1x 2m55s 154bpm",
+        "1x 7m30s 163bpm",
+        "1x 1m42s 168bpm"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1557,
+          "avg_power": 223,
+          "max_power": 368,
+          "avg_hr": 135,
+          "max_hr": 157,
+          "avg_cadence": 87.71687,
+          "zone": 2,
+          "training_load": 33.265965,
+          "decoupling": 0.46775597
+        },
+        {
+          "type": "WORK",
+          "label": "175s@261w89rpm",
+          "duration_secs": 175,
+          "avg_power": 261,
+          "max_power": 280,
+          "avg_hr": 154,
+          "max_hr": 160,
+          "avg_cadence": 89.417145,
+          "zone": 3,
+          "training_load": 4.9748173,
+          "decoupling": -3.9023921
+        },
+        {
+          "type": "WORK",
+          "label": "450s@291w90rpm",
+          "duration_secs": 450,
+          "avg_power": 291,
+          "max_power": 328,
+          "avg_hr": 163,
+          "max_hr": 170,
+          "avg_cadence": 89.71492,
+          "zone": 4,
+          "training_load": 16.011658,
+          "decoupling": -1.1171533
+        },
+        {
+          "type": "WORK",
+          "label": "102s@318w92rpm",
+          "duration_secs": 102,
+          "avg_power": 318,
+          "max_power": 341,
+          "avg_hr": 168,
+          "max_hr": 171,
+          "avg_cadence": 91.97059,
+          "zone": 5,
+          "training_load": 4.331513,
+          "decoupling": 3.7087934
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 276,
+          "avg_power": 104,
+          "max_power": 290,
+          "avg_hr": 134,
+          "max_hr": 170,
+          "avg_cadence": 84.34375,
+          "zone": 2,
+          "training_load": 2.350009,
+          "decoupling": -3.253085
         }
       ]
     }
