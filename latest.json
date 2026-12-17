@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-17T10:31:04.113237",
+    "last_updated": "2026-12-17T16:55:29.557890",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -109,24 +109,6 @@
       "context": "ACWR 1.39 above safe range. Injury/overreach risk elevated.",
       "persistence_days": null,
       "tier": 2
-    },
-    {
-      "metric": "race_week",
-      "value": 1,
-      "severity": "info",
-      "threshold": "RACE_A within 7 days",
-      "context": "Race week D-1 of 'Teoria delle Strutture'. Today: Rest / minimal, 0-8 TSS. Z1 only if active",
-      "persistence_days": null,
-      "tier": 1
-    },
-    {
-      "metric": "race_week_tsb",
-      "value": -11.8,
-      "severity": "warning",
-      "threshold": "TSB target 10-25",
-      "context": "Projected race-day TSB -11.8 is below target range 10-25. Consider additional rest to reach target.",
-      "persistence_days": null,
-      "tier": 1
     }
   ],
   "readiness_decision": {
@@ -167,12 +149,12 @@
       "unavailable": 0
     },
     "phase_context": {
-      "phase": "Taper",
+      "phase": "Build",
       "phase_week": 1,
-      "amber_threshold": 1,
-      "modifier_applied": "race_week_tightened"
+      "amber_threshold": 3,
+      "modifier_applied": "build_loosened"
     },
-    "race_week_defers": true,
+    "race_week_defers": false,
     "modification": {
       "triggers": [
         "acwr"
@@ -275,10 +257,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 41.08,
-      "atl": 59.87,
-      "tsb": -18.79,
-      "ramp_rate": 2.96,
+      "ctl": 40.51,
+      "atl": 56.98,
+      "tsb": -16.47,
+      "ramp_rate": 2.39,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
@@ -679,11 +661,9 @@
       ]
     },
     "phase_detection": {
-      "phase": "Taper",
-      "confidence": "medium",
-      "reason_codes": [
-        "RACE_IMMINENT"
-      ],
+      "phase": "Build",
+      "confidence": "high",
+      "reason_codes": [],
       "basis": {
         "stream_1": {
           "ctl_slope": null,
@@ -696,10 +676,10 @@
           "hard_sessions_planned": 3,
           "current_week_hard_days_completed": 3,
           "current_week_hard_days_total": 6,
-          "race_proximity": 1,
+          "race_proximity": 2,
           "next_week_load": null,
           "plan_coverage_current_week": 0.4,
-          "plan_coverage_next_week": 0.5
+          "plan_coverage_next_week": 0.6
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -709,10 +689,8 @@
       "dossier_declared": null,
       "dossier_agreement": null
     },
-    "phase_detected": "Taper",
-    "phase_triggers": [
-      "RACE_IMMINENT"
-    ],
+    "phase_detected": "Build",
+    "phase_triggers": [],
     "seasonal_context": "Off-season / Transition",
     "benchmark_indoor": {
       "current_ftp": 213,
@@ -734,7 +712,7 @@
     "p_max": 968,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-17T10:31:04.112156",
+    "calculation_timestamp": "2026-12-17T16:55:29.557087",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -4632,8 +4610,22 @@
   ],
   "planned_workouts": [
     {
-      "id": 166314229,
+      "id": 170167068,
       "date": "2026-12-17",
+      "name": "IntervalCoach - Attivazione pre-gara",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 33,
+      "duration_hours": 0.54,
+      "duration_formatted": "32m30s",
+      "workout_summary": "5m | 15m | 5\u00d720s / 1m30s rec | 20s | 3m",
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description": "Warmup\n- 5m 73-77% pace\n\nMain Set\n- Corsa Facile 15m 72-77% pace\n\n5x\n- Allunghi 20s 125-130% pace\n- Corsetta 1m30 72-76% pace\n\nMain Set\n- Allunghi 20s 125-130% pace\n\nCooldown\n- 3m 72-76% pace\n\n[Weekly Plan - Race Week \u00b7 type:openers \u00b7 v:1]"
+    },
+    {
+      "id": 166314229,
+      "date": "2026-12-18",
       "name": "Progressivo 6km",
       "type": "WORKOUT",
       "sport_type": "Run",
@@ -4643,19 +4635,6 @@
       "workout_summary": null,
       "has_terrain": false,
       "description": "- 1km Z1 HR\n- 2km Z2 HR\n- 2km Z3 HR\n- 500mtr Z4 HR\n- 500mtr Z1 HR"
-    },
-    {
-      "id": 158002712,
-      "date": "2026-12-18",
-      "name": "Teoria delle Strutture",
-      "type": "RACE_A",
-      "sport_type": "Other",
-      "planned_tss": null,
-      "duration_hours": 0.0,
-      "duration_formatted": "0s",
-      "workout_summary": null,
-      "has_terrain": false,
-      "description": ""
     },
     {
       "id": 158003106,
@@ -4684,6 +4663,20 @@
       "description": "https://gpasanmarino.net/podistica/"
     },
     {
+      "id": 170168977,
+      "date": "2026-12-21",
+      "name": "IntervalCoach - Recupero aerobico",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 54,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description": "Warmup\n- 9m 69-73% pace\n\nMain Set\n- Facile 23m 71-75% pace intensity=recovery\n- Scarico 22m 73-77% pace intensity=recovery\n\nCooldown\n- 6m 72-76% pace\n\n[Weekly Plan - Peak \u00b7 type:recovery \u00b7 v:1]"
+    },
+    {
       "id": 166314824,
       "date": "2026-12-22",
       "name": "Lento 10km + allunghi",
@@ -4708,7 +4701,7 @@
       "workout_summary": "5m | 17m | 5\u00d715s / 1m rec | 15s | 4m",
       "has_terrain": false,
       "start_time": "09:00",
-      "description": "Warmup\n- 5m ramp 72-76% pace\n\nMain Set\n- Corsa Facile 17m 72-77% pace\n\n5x\n- Allunghi 15s 125-130% pace\n- Corsetta 1m 72-76% pace\n\nMain Set\n- Allunghi 15s 125-130% pace\n\nCooldown\n- 4m ramp 76-72% pace\n\n[Weekly Plan - Recovery \u00b7 type:strides \u00b7 v:1]"
+      "description": "Warmup\n- 5m ramp 72-76% pace\n\nMain Set\n- Corsa Facile 17m 72-77% pace\n\n5x\n- Allunghi 15s 125-130% pace\n- Corsetta 1m 72-76% pace\n\nMain Set\n- Allunghi 15s 125-130% pace\n\nCooldown\n- 4m ramp 76-72% pace\n\n[Weekly Plan - Peak \u00b7 type:strides \u00b7 v:1]"
     },
     {
       "id": 166314966,
@@ -4842,12 +4835,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 6,
-    "success": 2,
-    "patternA": 2,
+    "attempted": 8,
+    "success": 3,
+    "patternA": 3,
     "patternB": 0,
     "bail_no_workout_doc": 2,
-    "bail_no_match": 4
+    "bail_no_match": 5
   },
   "weekly_summary": {
     "total_training_hours": 14.96,
@@ -4859,32 +4852,22 @@
   },
   "race_calendar": {
     "next_race": {
-      "name": "Teoria delle Strutture",
-      "date": "2026-12-18",
-      "category": "RACE_A",
-      "type": "Other",
-      "days_until": 1,
+      "name": "Xmas Night Run",
+      "date": "2026-12-19",
+      "category": "RACE_C",
+      "type": "Run",
+      "days_until": 2,
       "moving_time_seconds": null,
-      "distance_meters": null,
+      "distance_meters": 6500.0,
       "display": {
-        "distance": null
+        "distance": {
+          "value": 6.5,
+          "unit": "km"
+        }
       },
       "has_terrain": false
     },
     "all_races": [
-      {
-        "name": "Teoria delle Strutture",
-        "date": "2026-12-18",
-        "category": "RACE_A",
-        "type": "Other",
-        "days_until": 1,
-        "moving_time_seconds": null,
-        "distance_meters": null,
-        "display": {
-          "distance": null
-        },
-        "has_terrain": false
-      },
       {
         "name": "Xmas Night Run",
         "date": "2026-12-19",
@@ -5000,58 +4983,7 @@
       "active": false
     },
     "race_week": {
-      "active": true,
-      "event_name": "Teoria delle Strutture",
-      "event_date": "2026-12-18",
-      "event_category": "RACE_A",
-      "event_type": "Other",
-      "event_duration_class": "long_endurance",
-      "event_moving_time_seconds": null,
-      "days_until_event": 1,
-      "current_day": "D-1",
-      "ctl_baseline": 41.1,
-      "normal_weekly_tss": 287.6,
-      "race_week_tss_budget": {
-        "min": 115,
-        "max": 158
-      },
-      "race_week_tss_spent": 486,
-      "race_week_tss_remaining": {
-        "min": 0,
-        "max": 0
-      },
-      "projected_race_day_tsb": -11.8,
-      "tsb_target_range": {
-        "min": 10,
-        "max": 25
-      },
-      "today": {
-        "label": "Rest / minimal",
-        "load_target_tss": {
-          "min": 0,
-          "max": 8
-        },
-        "zones": "Z1 only if active",
-        "purpose": "Final rest, logistics, equipment check."
-      },
-      "carb_loading": {
-        "applicable": true,
-        "active": true,
-        "starts": "D-4",
-        "start_date": "2026-12-14",
-        "note": "10-12 g\u00b7kg\u207b\u00b9/day. No depletion phase needed."
-      },
-      "opener": {
-        "day": "D-2",
-        "date": "2026-12-16",
-        "intensity": "lighter"
-      },
-      "go_no_go": {
-        "tsb_status": "flag",
-        "notes": [
-          "Projected race-day TSB -11.8 is significantly below target range 10-25. Fatigue may impact performance."
-        ]
-      }
+      "active": false
     }
   }
 }
