@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T11:14:49.904821",
+    "last_updated": "2026-12-18T16:46:37.029329",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -326,7 +326,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 549,
+      "steps": 2317,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -713,7 +713,7 @@
     "p_max": 968,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-18T11:14:49.903972",
+    "calculation_timestamp": "2026-12-18T16:46:37.028724",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -4607,7 +4607,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 549,
+      "steps": 2317,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
