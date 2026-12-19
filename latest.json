@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T00:00:04.301385",
+    "last_updated": "2026-12-19T04:21:27.408782",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -10.6
+        "value": -5.4
       }
     },
     "signal_summary": {
@@ -156,7 +156,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-18",
-    "age_days": 61,
+    "age_days": 62,
     "total_months": 17,
     "history_confidence": "high"
   },
@@ -242,17 +242,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 40.03,
-      "atl": 50.59,
-      "tsb": -10.56,
-      "ramp_rate": 1.14,
+      "ctl": 38.62,
+      "atl": 44.02,
+      "tsb": -5.4,
+      "ramp_rate": -0.26,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
-      "eftp": 291.4,
-      "w_prime": 23978,
+      "eftp": 291.1,
+      "w_prime": 23954,
       "w_prime_kj": 24.0,
-      "p_max": 967,
+      "p_max": 966,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -617,7 +617,7 @@
           },
           "coverage_ratio": 0.57,
           "ftp_used": 213,
-          "w_prime_used": 23978,
+          "w_prime_used": 23954,
           "ftp_staleness_days": 5,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
         }
@@ -690,13 +690,13 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 291.4,
-    "w_prime": 23978,
+    "eftp": 291.1,
+    "w_prime": 23954,
     "w_prime_kj": 24.0,
-    "p_max": 967,
+    "p_max": 966,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T00:00:04.300632",
+    "calculation_timestamp": "2026-12-19T04:21:27.407712",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 7,
