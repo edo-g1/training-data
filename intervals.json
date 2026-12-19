@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:27:52.392593",
+  "generated_at": "2026-12-19T19:13:26.751649",
   "version": "3.112",
   "script_hash": "d151d2e118f2",
   "scan_hours": 72,
@@ -2734,6 +2734,74 @@
           "avg_cadence": 82.0,
           "zone": 3,
           "training_load": 0.035581462
+        }
+      ]
+    },
+    {
+      "activity_id": "i224958495",
+      "date": "2026-12-19",
+      "type": "Run",
+      "name": "Filottrano Xmas Night Run",
+      "interval_summary": [
+        "1x 9m59s 176bpm"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 588,
+          "avg_power": 1,
+          "max_power": 376,
+          "avg_hr": 178,
+          "max_hr": 184,
+          "avg_cadence": 88.58843,
+          "zone": 5,
+          "training_load": 0.015597354,
+          "decoupling": "-Infinity"
+        },
+        {
+          "type": "WORK",
+          "label": "599s@375w87rpm",
+          "duration_secs": 599,
+          "avg_power": 375,
+          "max_power": 422,
+          "avg_hr": 176,
+          "max_hr": 181,
+          "avg_cadence": 87.12688,
+          "zone": 5,
+          "training_load": 34.59161,
+          "decoupling": -0.19269037
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_power": 375,
+          "max_power": 375,
+          "avg_hr": 177,
+          "max_hr": 177,
+          "avg_cadence": 89.0,
+          "zone": 5,
+          "training_load": 0.05868412
+        }
+      ]
+    },
+    {
+      "activity_id": "i224945338",
+      "date": "2026-12-19",
+      "type": "Run",
+      "name": "Filottrano Corsa",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 388,
+          "avg_power": 306,
+          "max_power": 779,
+          "avg_hr": 145,
+          "max_hr": 166,
+          "avg_cadence": 79.680115,
+          "zone": 3,
+          "training_load": 14.005814,
+          "decoupling": -8.064843
         }
       ]
     }
