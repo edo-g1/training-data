@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-29T16:40:11.671916",
+    "last_updated": "2026-12-29T22:24:40.085415",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -15.0
+        "value": -10.7
       }
     },
     "signal_summary": {
@@ -218,10 +218,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 43.77,
-      "atl": 58.73,
-      "tsb": -14.96,
-      "ramp_rate": 2.61,
+      "ctl": 42.85,
+      "atl": 53.54,
+      "tsb": -10.69,
+      "ramp_rate": 1.69,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -287,7 +287,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 3003,
+      "steps": 4840,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -574,15 +574,14 @@
       },
       "dfa_a1_profile": null
     },
-    "consistency_index": 0.67,
+    "consistency_index": 0.5,
     "consistency_details": {
-      "planned_days": 3,
+      "planned_days": 2,
       "completed_days": 4,
-      "matched_days": 2,
+      "matched_days": 1,
       "planned_dates": [
         "2026-12-23",
-        "2026-12-26",
-        "2026-12-29"
+        "2026-12-26"
       ],
       "completed_dates": [
         "2026-12-24",
@@ -606,12 +605,12 @@
         },
         "stream_2": {
           "planned_tss_delta": null,
-          "hard_sessions_planned": 1,
+          "hard_sessions_planned": 0,
           "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 1,
+          "current_week_hard_days_total": 0,
           "race_proximity": 16,
           "next_week_load": null,
-          "plan_coverage_current_week": 0.1,
+          "plan_coverage_current_week": 0.0,
           "plan_coverage_next_week": 0.0
         },
         "data_quality": "good",
@@ -647,13 +646,13 @@
     "p_max": 965,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-29T16:40:11.670463",
+    "calculation_timestamp": "2026-12-29T22:24:40.084346",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 5,
       "activities_28d": 39,
-      "planned_workouts_7d": 4,
+      "planned_workouts_7d": 3,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 172
@@ -851,8 +850,8 @@
           "unit": "km/h"
         }
       },
-      "feel": null,
-      "rpe": null,
+      "feel": 2,
+      "rpe": 4,
       "effort_response": null,
       "zone_distribution": {
         "hr_zones": {
@@ -4696,7 +4695,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 3003,
+      "steps": 4840,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -4708,20 +4707,6 @@
     }
   ],
   "planned_workouts": [
-    {
-      "id": 172318522,
-      "date": "2026-12-29",
-      "name": "IntervalCoach - Fondo con accelerazioni",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 39,
-      "duration_hours": 0.83,
-      "duration_formatted": "50m",
-      "workout_summary": "8m @116W | 4\u00d76m @148W / 1m30s rec | 7m @148W | 5m @116W",
-      "has_terrain": false,
-      "start_time": "09:00",
-      "description": "Warmup\n- 8m ramp 45-65% 85rpm\n\nMain Set\n4x\n- Endurance 88rpm 6m 65-75% 88rpm\n- Cambio di Ritmo 92rpm 1m30 76-82% 92rpm\n\nMain Set\n- Endurance 88rpm 7m 65-75% 88rpm\n\nCooldown\n- 5m ramp 65-45%\n\n[Weekly Plan - Peak \u00b7 type:enduranceWithPickups \u00b7 v:1]"
-    },
     {
       "id": 158048258,
       "date": "2027-01-13",
@@ -4841,9 +4826,9 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 1,
-    "success": 1,
-    "patternA": 1,
+    "attempted": 0,
+    "success": 0,
+    "patternA": 0,
     "patternB": 0,
     "bail_no_workout_doc": 0,
     "bail_no_match": 0
