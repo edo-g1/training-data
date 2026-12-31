@@ -65,12 +65,12 @@
       "total_training_hours": 13.17,
       "total_training_formatted": "13h9m",
       "total_activities": 5,
-      "total_tss": 439
+      "total_tss": 523
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-31T11:21:35.353351",
+    "last_updated": "2026-12-31T18:54:45.396215",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -109,11 +109,20 @@
       "context": "HRV 30.0 is 30.2% below baseline. Monitor \u2014 alarm if persists >2 days.",
       "persistence_days": 1,
       "tier": 1
+    },
+    {
+      "metric": "tid_distribution",
+      "value": "Pyramidal",
+      "severity": "warning",
+      "threshold": "7d/28d classification mismatch",
+      "context": "TID shift: 7d Pyramidal vs 28d Polarized. Training distribution changing.",
+      "persistence_days": null,
+      "tier": 3
     }
   ],
   "readiness_decision": {
     "recommendation": "modify",
-    "priority": 2,
+    "priority": 1,
     "signals": {
       "hrv": {
         "status": "red",
@@ -134,21 +143,17 @@
       },
       "acwr": {
         "status": "green",
-        "value": 1.09
+        "value": 1.19
       },
       "ri": {
         "status": "green",
         "value": 0.65,
         "value_yesterday": 1.19
-      },
-      "tsb": {
-        "status": "amber",
-        "value": -18.2
       }
     },
     "signal_summary": {
       "green": 3,
-      "amber": 2,
+      "amber": 1,
       "red": 1,
       "unavailable": 0
     },
@@ -161,17 +166,15 @@
     "race_week_defers": false,
     "modification": {
       "triggers": [
-        "hrv",
-        "rhr",
-        "tsb"
+        "rhr"
       ],
       "suggested_adjustments": {
         "intensity": "reduce",
-        "volume": "reduce",
+        "volume": "preserve",
         "cap_zone": null
       }
     },
-    "reason": "P2 signal count. 1 red (hrv), 2 amber (rhr, tsb).",
+    "reason": "P1 acute overload (modify). TSB -25.34 < -25 with HRV -30.2% below baseline.",
     "alarm_refs": []
   },
   "history": {
@@ -190,7 +193,7 @@
       "AlpineSki": {
         "duration_decimal_hours": 5.34,
         "count": 2,
-        "tss": 74,
+        "tss": 87,
         "distance_km": 71.5,
         "display": {
           "distance": {
@@ -202,7 +205,7 @@
       "BackcountrySki": {
         "duration_decimal_hours": 6.62,
         "count": 2,
-        "tss": 290,
+        "tss": 361,
         "distance_km": 35.2,
         "display": {
           "distance": {
@@ -227,10 +230,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 45.55,
-      "atl": 63.78,
-      "tsb": -18.23,
-      "ramp_rate": 3.29,
+      "ctl": 47.67,
+      "atl": 73.01,
+      "tsb": -25.34,
+      "ramp_rate": 5.14,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -251,7 +254,7 @@
         "run": {
           "lthr": 171,
           "max_hr": 185,
-          "threshold_pace": 3.7313433,
+          "threshold_pace": 3.875969,
           "pace_units": "MINS_KM",
           "ftp": 258,
           "ftp_indoor": null
@@ -296,7 +299,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 45,
+      "steps": 2501,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -316,79 +319,79 @@
     "rhr_baseline_28d": 47.0,
     "latest_hrv": 30.0,
     "latest_rhr": 54,
-    "acwr": 1.09,
+    "acwr": 1.19,
     "acwr_interpretation": "optimal",
-    "monotony": 0.79,
-    "monotony_interpretation": "normal (primary sport 0.63, total 0.79 inflated by multi-sport)",
+    "monotony": 0.76,
+    "monotony_interpretation": "normal (primary sport 0.63, total 0.76 inflated by multi-sport)",
     "primary_sport": "other",
     "primary_sport_monotony": 0.63,
-    "primary_sport_tss_7d": 364.0,
+    "primary_sport_tss_7d": 448.0,
     "effective_monotony": 0.63,
     "multi_sport_detected": true,
-    "strain": 347.0,
-    "stress_tolerance": 4.4,
-    "load_recovery_ratio": 6.8,
-    "tss_7d_total": 439.0,
-    "tss_28d_total": 1616.0,
+    "strain": 397.0,
+    "stress_tolerance": 5.2,
+    "load_recovery_ratio": 8.0,
+    "tss_7d_total": 523.0,
+    "tss_28d_total": 1757.0,
     "zone_distribution_7d": {
-      "z1_hours": 9.54,
-      "z2_hours": 2.48,
-      "z3_hours": 0.12,
-      "z4_plus_hours": 1.05,
+      "z1_hours": 6.26,
+      "z2_hours": 1.38,
+      "z3_hours": 3.13,
+      "z4_plus_hours": 2.42,
       "total_hours": 13.19,
       "zone_basis": "mixed"
     },
-    "grey_zone_percentage": 0.9,
+    "grey_zone_percentage": 23.7,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
-    "quality_intensity_percentage": 8.0,
+    "quality_intensity_percentage": 18.4,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
-    "easy_time_ratio": 0.91,
+    "easy_time_ratio": 0.58,
     "easy_time_ratio_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
-    "hard_days_this_week": 0,
+    "hard_days_this_week": 2,
     "hard_days_note": "Power ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. HR fallback (when no power): z4+ >= 10min, z5+ >= 5min. Per Seiler 3-zone model + Foster. HR-based days flagged with intensity_basis: hr",
     "seiler_tid_7d": {
-      "z1_seconds": 43266,
-      "z2_seconds": 414,
-      "z3_seconds": 3790,
-      "z1_pct": 91.1,
-      "z2_pct": 0.9,
-      "z3_pct": 8.0,
-      "polarization_index": 2.92,
-      "classification": "Polarized",
+      "z1_seconds": 27473,
+      "z2_seconds": 11274,
+      "z3_seconds": 8723,
+      "z1_pct": 57.9,
+      "z2_pct": 23.7,
+      "z3_pct": 18.4,
+      "polarization_index": null,
+      "classification": "Pyramidal",
       "zone_basis": "mixed"
     },
     "seiler_tid_7d_primary": {
-      "z1_seconds": 42787,
-      "z2_seconds": 325,
-      "z3_seconds": 0,
-      "z1_pct": 99.2,
-      "z2_pct": 0.8,
-      "z3_pct": 0.0,
+      "z1_seconds": 26994,
+      "z2_seconds": 11185,
+      "z3_seconds": 4933,
+      "z1_pct": 62.6,
+      "z2_pct": 25.9,
+      "z3_pct": 11.4,
       "polarization_index": null,
-      "classification": "Base",
+      "classification": "Pyramidal",
       "zone_basis": "hr",
       "sport": "other"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 127369,
-      "z2_seconds": 6628,
-      "z3_seconds": 35418,
-      "z1_pct": 75.2,
-      "z2_pct": 3.9,
-      "z3_pct": 20.9,
-      "polarization_index": 2.6,
+      "z1_seconds": 107539,
+      "z2_seconds": 20951,
+      "z3_seconds": 40925,
+      "z1_pct": 63.5,
+      "z2_pct": 12.4,
+      "z3_pct": 24.2,
+      "polarization_index": 2.09,
       "classification": "Polarized",
       "zone_basis": "mixed"
     },
     "seiler_tid_28d_primary": {
-      "z1_seconds": 108364,
-      "z2_seconds": 601,
-      "z3_seconds": 29,
-      "z1_pct": 99.4,
-      "z2_pct": 0.6,
-      "z3_pct": 0.0,
+      "z1_seconds": 88534,
+      "z2_seconds": 14924,
+      "z3_seconds": 5536,
+      "z1_pct": 81.2,
+      "z2_pct": 13.7,
+      "z3_pct": 5.1,
       "polarization_index": null,
-      "classification": "Base",
+      "classification": "Pyramidal",
       "zone_basis": "hr",
       "sport": "other"
     },
@@ -415,19 +418,19 @@
       },
       "hrrc": {
         "mean_hrrc_7d": 41.0,
-        "mean_hrrc_28d": 30.0,
+        "mean_hrrc_28d": 31.4,
         "qualifying_sessions_7d": 1,
-        "qualifying_sessions_28d": 18,
+        "qualifying_sessions_28d": 19,
         "trend": "improving",
         "note": "HRRc = heart rate recovery (largest 60s HR drop in bpm after exceeding threshold HR for >1 min). Higher = better parasympathetic recovery. Null when threshold not reached, recording stopped before cooldown, or no HR data. Trend: 7d mean vs 28d mean, >10% = meaningful (min 1 session/7d, 3 sessions/28d). Display only \u2014 not wired into readiness_decision signals."
       },
       "tid_comparison": {
-        "classification_7d": "Polarized",
+        "classification_7d": "Pyramidal",
         "classification_28d": "Polarized",
-        "pi_7d": 2.92,
-        "pi_28d": 2.6,
-        "pi_delta": 0.32,
-        "drift": "consistent",
+        "pi_7d": null,
+        "pi_28d": 2.09,
+        "pi_delta": null,
+        "drift": "shifting",
         "note": "Compares 7d vs 28d Seiler TID to detect distribution shifts. pi_delta positive = more polarized acutely."
       },
       "power_curve_delta": {
@@ -614,8 +617,8 @@
         "stream_2": {
           "planned_tss_delta": null,
           "hard_sessions_planned": 0,
-          "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 0,
+          "current_week_hard_days_completed": 2,
+          "current_week_hard_days_total": 2,
           "race_proximity": 14,
           "next_week_load": null,
           "plan_coverage_current_week": 0.0,
@@ -654,7 +657,7 @@
     "p_max": 965,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-31T11:21:35.352391",
+    "calculation_timestamp": "2026-12-31T18:54:45.395006",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -675,8 +678,8 @@
       "name": "Alleghe Sci alpinismo",
       "duration_hours": 4.63,
       "distance_km": 24.77,
-      "tss": 204,
-      "intensity_factor": 64.49961,
+      "tss": 254,
+      "intensity_factor": 71.971214,
       "avg_power": null,
       "normalized_power": null,
       "avg_hr": 141,
@@ -720,18 +723,16 @@
           "unit": "km/h"
         }
       },
-      "feel": null,
-      "rpe": null,
-      "effort_response": null,
+      "feel": 3,
+      "rpe": 5,
+      "effort_response": "negative",
       "zone_distribution": {
         "hr_zones": {
-          "z1_time": 10385,
-          "z2_time": 6014,
-          "z3_time": 269,
-          "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z1_time": 2879,
+          "z2_time": 2932,
+          "z3_time": 7536,
+          "z4_time": 3303,
+          "z5_time": 18
         }
       },
       "has_intervals": false,
@@ -744,8 +745,8 @@
       "name": "Civetta Sci",
       "duration_hours": 2.85,
       "distance_km": 42.66,
-      "tss": 29,
-      "intensity_factor": 30.91713,
+      "tss": 33,
+      "intensity_factor": 32.98049,
       "avg_power": null,
       "normalized_power": null,
       "avg_hr": 90,
@@ -794,13 +795,11 @@
       "effort_response": null,
       "zone_distribution": {
         "hr_zones": {
-          "z1_time": 10282,
-          "z2_time": 0,
-          "z3_time": 0,
+          "z1_time": 10092,
+          "z2_time": 127,
+          "z3_time": 63,
           "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z5_time": 0
         }
       },
       "has_intervals": false,
@@ -813,8 +812,8 @@
       "name": "Civetta Sci",
       "duration_hours": 2.49,
       "distance_km": 28.86,
-      "tss": 45,
-      "intensity_factor": 40.207027,
+      "tss": 54,
+      "intensity_factor": 44.044594,
       "avg_power": null,
       "normalized_power": null,
       "avg_hr": 109,
@@ -863,13 +862,11 @@
       "effort_response": null,
       "zone_distribution": {
         "hr_zones": {
-          "z1_time": 8860,
-          "z2_time": 132,
-          "z3_time": 33,
-          "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z1_time": 7435,
+          "z2_time": 953,
+          "z3_time": 552,
+          "z4_time": 80,
+          "z5_time": 5
         }
       },
       "has_intervals": false,
@@ -882,8 +879,8 @@
       "name": "Alleghe Sci alpinismo",
       "duration_hours": 1.99,
       "distance_km": 10.43,
-      "tss": 86,
-      "intensity_factor": 64.074615,
+      "tss": 107,
+      "intensity_factor": 71.4708,
       "avg_power": null,
       "normalized_power": null,
       "avg_hr": 137,
@@ -929,16 +926,14 @@
       },
       "feel": 2,
       "rpe": 4,
-      "effort_response": null,
+      "effort_response": "neutral",
       "zone_distribution": {
         "hr_zones": {
-          "z1_time": 4416,
-          "z2_time": 2698,
-          "z3_time": 23,
-          "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z1_time": 1714,
+          "z2_time": 862,
+          "z3_time": 3034,
+          "z4_time": 1527,
+          "z5_time": 0
         }
       },
       "has_intervals": false,
@@ -1951,9 +1946,7 @@
           "z2_time": 0,
           "z3_time": 0,
           "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z5_time": 0
         }
       },
       "has_intervals": false,
@@ -1966,8 +1959,8 @@
       "name": "Bouldering",
       "duration_hours": 1.99,
       "distance_km": 0.0,
-      "tss": 15,
-      "intensity_factor": 27.483639,
+      "tss": 18,
+      "intensity_factor": 30.106817,
       "avg_power": null,
       "normalized_power": null,
       "avg_hr": 79,
@@ -2007,13 +2000,11 @@
       "effort_response": null,
       "zone_distribution": {
         "hr_zones": {
-          "z1_time": 7152,
-          "z2_time": 0,
-          "z3_time": 0,
+          "z1_time": 7102,
+          "z2_time": 35,
+          "z3_time": 15,
           "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z5_time": 0
         }
       },
       "has_intervals": false,
@@ -2239,8 +2230,8 @@
       "name": "Falesia Campambiardo",
       "duration_hours": 5.38,
       "distance_km": 0.0,
-      "tss": 104,
-      "intensity_factor": 43.940784,
+      "tss": 124,
+      "intensity_factor": 47.980194,
       "avg_power": null,
       "normalized_power": null,
       "avg_hr": 112,
@@ -2283,13 +2274,11 @@
       "effort_response": null,
       "zone_distribution": {
         "hr_zones": {
-          "z1_time": 19038,
-          "z2_time": 258,
-          "z3_time": 69,
-          "z4_time": 22,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z1_time": 15624,
+          "z2_time": 2006,
+          "z3_time": 1549,
+          "z4_time": 159,
+          "z5_time": 49
         }
       },
       "has_intervals": false,
@@ -2688,9 +2677,7 @@
           "z2_time": 0,
           "z3_time": 0,
           "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z5_time": 0
         }
       },
       "has_intervals": false,
@@ -2704,8 +2691,8 @@
       "name": "Isometria",
       "duration_hours": 0.27,
       "distance_km": 0.0,
-      "tss": 2,
-      "intensity_factor": 27.105238,
+      "tss": 3,
+      "intensity_factor": 33.197,
       "avg_power": null,
       "normalized_power": null,
       "avg_hr": 84,
@@ -2749,9 +2736,7 @@
           "z2_time": 0,
           "z3_time": 0,
           "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z5_time": 0
         }
       },
       "has_intervals": false,
@@ -2876,8 +2861,8 @@
       "name": "Striature Nere",
       "duration_hours": 2.63,
       "distance_km": 0.0,
-      "tss": 59,
-      "intensity_factor": 47.336483,
+      "tss": 71,
+      "intensity_factor": 51.927708,
       "avg_power": null,
       "normalized_power": null,
       "avg_hr": 118,
@@ -2901,7 +2886,7 @@
       "variability_index": null,
       "decoupling": null,
       "efficiency_factor": null,
-      "hrrc": null,
+      "hrrc": 57,
       "elevation_m": 66.0,
       "display": {
         "distance": {
@@ -2920,13 +2905,11 @@
       "effort_response": null,
       "zone_distribution": {
         "hr_zones": {
-          "z1_time": 9004,
-          "z2_time": 258,
-          "z3_time": 207,
-          "z4_time": 7,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z1_time": 6845,
+          "z2_time": 1208,
+          "z3_time": 1051,
+          "z4_time": 263,
+          "z5_time": 109
         }
       },
       "has_intervals": false,
@@ -3189,9 +3172,7 @@
           "z2_time": 0,
           "z3_time": 0,
           "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z5_time": 0
         }
       },
       "has_intervals": false,
@@ -3854,8 +3835,8 @@
       "name": "Frasassi - La Botta - 7b",
       "duration_hours": 3.22,
       "distance_km": 4.55,
-      "tss": 119,
-      "intensity_factor": 40.42421,
+      "tss": 140,
+      "intensity_factor": 43.84621,
       "avg_power": null,
       "normalized_power": null,
       "avg_hr": 100,
@@ -3904,13 +3885,11 @@
       "effort_response": null,
       "zone_distribution": {
         "hr_zones": {
-          "z1_time": 26148,
-          "z2_time": 70,
-          "z3_time": 0,
-          "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z1_time": 22155,
+          "z2_time": 2916,
+          "z3_time": 1124,
+          "z4_time": 23,
+          "z5_time": 0
         }
       },
       "has_intervals": false,
@@ -3972,9 +3951,7 @@
           "z2_time": 0,
           "z3_time": 0,
           "z4_time": 0,
-          "z5_time": 0,
-          "z6_time": 0,
-          "z7_time": 0
+          "z5_time": 0
         }
       },
       "has_intervals": false,
@@ -4438,7 +4415,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 45,
+      "steps": 2501,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -4579,7 +4556,7 @@
   "weekly_summary": {
     "total_training_hours": 13.17,
     "total_training_formatted": "13h9m",
-    "total_tss": 439,
+    "total_tss": 523,
     "activities_count": 5,
     "avg_hrv": 43.0,
     "avg_resting_hr": 50.1
